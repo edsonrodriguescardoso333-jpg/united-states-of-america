@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FALLBACK DE SEGURANÇA: */
+/* Garante fundo escuro mesmo se o Tailwind falhar */
+body {
+  background-color: #0f172a; /* Slate 900 Hex */
+  color: #f8fafc; /* Slate 50 Hex */
+  margin: 0;
+  font-family: sans-serif;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden; /* Evita scroll duplo */
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
